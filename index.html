@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sophinkarte — Arte en la Piel · Santiago, Chile</title>
+  <meta name="description" content="Sophinkarte — Tatuadora y artista plástica chilena. Puntillismo, línea fina y tatuaje a mano. Estudio privado en Vitacura, Santiago." />
+  <meta property="og:title" content="Sophinkarte — Arte en la Piel" />
+  <meta property="og:description" content="Tatuadora y artista plástica chilena. Puntillismo, línea fina y tatuaje a mano. Vitacura, Santiago." />
+  <meta property="og:image" content="assets/photos/photo_sophie_portrait.png" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Sophinkarte — Inicio">
+        <img src="assets/photos/logo.jpg" alt="Sophinkarte" />
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero" aria-label="Inicio">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/photos/photo_sophie_portrait.png" alt="" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-name">Sophinkarte</h1>
+      <p class="hero-tagline">Arte en la piel · Línea fina &amp; Puntillismo · Santiago, Chile</p>
+      <a href="https://instagram.com/sophinkarte" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white">
+        Agendar por Instagram
+      </a>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">↓</div>
+  </section>
+
+  <!-- ===================== SOBRE MÍ ===================== -->
+  <section class="sobre-mi" id="sobre-mi" aria-label="Sobre mí">
+    <div class="container">
+      <div class="sobre-mi-grid">
+        <div class="sobre-mi-text fade-in">
+          <span class="section-label">Sobre mí</span>
+          <h2>Sophie Meynial</h2>
+          <p>
+            Tatuadora y artista plástica chilena. Su primer acercamiento al arte fue a través
+            de la pintura. Estudió artes visuales y ciencias sociales en University of New South
+            Wales, Australia.
+          </p>
+          <p>
+            Luego de años afinando la mano con la pintura y el papel, empezó a tatuar.
+            Actualmente lleva <strong>6 años de experiencia</strong>. Se especializa en
+            <strong>puntillismo y línea fina</strong>, y también tatúa
+            <strong>a mano, punto por punto, sin máquina</strong>.
+          </p>
+          <p>
+            Para ella no se trata solo del arte plasmado en la piel, sino la felicidad que le
+            da ver la cara de un cliente feliz con el resultado.
+          </p>
+        </div>
+        <div class="sobre-mi-image fade-in fade-in--delay">
+          <img src="assets/photos/photo_sophie_working_bw.jpg" alt="Sophie Meynial tatuando" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PORTFOLIO ===================== -->
+  <section class="portfolio-section" id="portfolio" aria-label="Portfolio">
+    <div class="container-wide">
+      <div class="section-header fade-in">
+        <span class="section-label">Trabajo</span>
+        <h2>Portfolio</h2>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <div class="portfolio-item" data-index="0" tabindex="0" role="button" aria-label="Ver Línea fina botánica">
+          <img src="assets/portfolio/portfolio_01_linefine_arm.jpg" alt="Línea fina botánica" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Línea fina botánica</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="1" tabindex="0" role="button" aria-label="Ver Rama en la oreja">
+          <img src="assets/portfolio/portfolio_02_ear_branch.jpg" alt="Rama en la oreja" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Rama en la oreja</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="2" tabindex="0" role="button" aria-label="Ver Venus atrapamoscas">
+          <img src="assets/portfolio/portfolio_03_runout_venusfly.jpg" alt="Venus atrapamoscas" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Venus atrapamoscas</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="3" tabindex="0" role="button" aria-label="Ver Puma con helecho">
+          <img src="assets/portfolio/portfolio_04_puma_fern_dotwork.jpg" alt="Puma con helecho" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Puma con helecho</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="4" tabindex="0" role="button" aria-label="Ver Ammonite en puntillismo">
+          <img src="assets/portfolio/portfolio_05_ammonite_dotwork.jpg" alt="Ammonite en puntillismo" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Ammonite en puntillismo</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="5" tabindex="0" role="button" aria-label="Ver Ají a color">
+          <img src="assets/portfolio/portfolio_06_chili_color.jpg" alt="Ají a color" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Ají a color</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="6" tabindex="0" role="button" aria-label="Ver Agave">
+          <img src="assets/portfolio/portfolio_07_agave_linefine.jpg" alt="Agave" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Agave</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="7" tabindex="0" role="button" aria-label="Ver Fantasmita">
+          <img src="assets/portfolio/portfolio_08_ghost_wrist.jpg" alt="Fantasmita" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Fantasmita</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="8" tabindex="0" role="button" aria-label="Ver Calla lily">
+          <img src="assets/portfolio/portfolio_09_callalily_minimal.jpg" alt="Calla lily" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Calla lily</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="9" tabindex="0" role="button" aria-label="Ver Mandala en tobillo">
+          <img src="assets/portfolio/portfolio_10_lotus_ankle_dotwork.jpg" alt="Mandala en tobillo" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Mandala en tobillo</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="10" tabindex="0" role="button" aria-label="Ver Araucaria">
+          <img src="assets/portfolio/portfolio_12_araucaria_color.jpg" alt="Araucaria" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Araucaria</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="11" tabindex="0" role="button" aria-label="Ver Estrellas mínimas">
+          <img src="assets/portfolio/portfolio_13_ankle_stars.jpg" alt="Estrellas mínimas" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Estrellas mínimas</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="12" tabindex="0" role="button" aria-label="Ver Hoja en mano">
+          <img src="assets/portfolio/portfolio_14_hand_leaf_bw.jpg" alt="Hoja en mano" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Hoja en mano</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="13" tabindex="0" role="button" aria-label="Ver Sol y diamante">
+          <img src="assets/portfolio/portfolio_15_sun_diamond_linefine.jpg" alt="Sol y diamante" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Sol y diamante</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="14" tabindex="0" role="button" aria-label="Ver Libélula">
+          <img src="assets/portfolio/portfolio_16_dragonfly_neck.jpg" alt="Libélula" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Libélula</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="15" tabindex="0" role="button" aria-label="Ver Araucaria en puntillismo">
+          <img src="assets/portfolio/portfolio_17_araucaria_bw.jpg" alt="Araucaria en puntillismo" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Araucaria en puntillismo</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="16" tabindex="0" role="button" aria-label="Ver Tallo en mano">
+          <img src="assets/portfolio/portfolio_18_hand_stem_bw.jpg" alt="Tallo en mano" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Tallo en mano</span></div>
+        </div>
+
+        <div class="portfolio-item" data-index="17" tabindex="0" role="button" aria-label="Ver Calla lily II">
+          <img src="assets/portfolio/portfolio_11_callalily_minimal_2.jpg" alt="Calla lily II" loading="lazy" />
+          <div class="portfolio-overlay" aria-hidden="true"><span class="portfolio-overlay-text">Calla lily II</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&#x2715;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Imagen anterior">&#x2039;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Siguiente imagen">&#x203A;</button>
+    <div class="lightbox-inner">
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICIOS ===================== -->
+  <section class="servicios" id="servicios" aria-label="Servicios">
+    <div class="container">
+      <div class="servicios-grid">
+        <div class="servicios-heading fade-in">
+          <span class="section-label">Lo que hago</span>
+          <h2>Servicios</h2>
+        </div>
+        <div class="servicios-content fade-in fade-in--delay">
+          <ul class="servicios-list">
+            <li class="servicios-item">
+              <h3>Sesiones personalizadas</h3>
+              <p>Diseño propio o adaptado a tu idea. Trabajamos juntos en cada detalle hasta que el diseño sea exactamente lo que imaginabas.</p>
+            </li>
+            <li class="servicios-item">
+              <h3>Retoques</h3>
+              <p>Para mantener tu tatuaje perfecto a lo largo del tiempo.</p>
+            </li>
+            <li class="servicios-item">
+              <h3>Flash Days</h3>
+              <p>Ocasionalmente. Seguir Instagram para fechas y diseños disponibles.</p>
+            </li>
+          </ul>
+          <div class="servicios-info">
+            <p class="precio-tag">Precio mínimo: $60.000 CLP</p>
+            <p>Para cotizar necesito saber: <strong>qué tatuar, tamaño y zona del cuerpo</strong>.</p>
+            <p class="nota-discreta">No tatúo la cara.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESO ===================== -->
+  <section class="proceso" id="proceso" aria-label="El proceso">
+    <div class="container-wide">
+      <div class="proceso-header fade-in">
+        <span class="section-label">Detrás del tatuaje</span>
+        <h2>El proceso</h2>
+        <p class="proceso-intro">
+          Cada tatuaje es único. Desde la idea hasta el resultado, trabajamos juntos en cada detalle.
+        </p>
+      </div>
+      <div class="proceso-videos">
+        <div class="proceso-video-wrap fade-in">
+          <video autoplay muted loop playsinline poster="" preload="none">
+            <source data-src="assets/videos/video_proceso_01.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="proceso-video-wrap fade-in fade-in--delay">
+          <video autoplay muted loop playsinline poster="" preload="none">
+            <source data-src="assets/videos/video_proceso_02.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="proceso-video-wrap fade-in fade-in--delay2">
+          <video autoplay muted loop playsinline poster="" preload="none">
+            <source data-src="assets/videos/video_proceso_03.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EL ESPACIO ===================== -->
+  <section class="espacio" id="espacio" aria-label="El estudio">
+    <img class="espacio-img" src="assets/photos/photo_studio.jpg" alt="Estudio Sophinkarte en Vitacura con vista a la cordillera" loading="lazy" />
+    <div class="espacio-overlay" aria-hidden="true"></div>
+    <div class="espacio-content fade-in">
+      <span class="section-label">El lugar</span>
+      <h2>Estudio privado</h2>
+      <p>
+        Un espacio íntimo y cálido en <strong>Vitacura, Santiago</strong>,
+        con vista a la cordillera. Diseñado para que la experiencia sea tan
+        especial como el resultado.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== CÓMO AGENDAR ===================== -->
+  <section class="agendar" id="contacto" aria-label="Cómo agendar">
+    <div class="container">
+      <div class="agendar-grid">
+        <div class="agendar-steps fade-in">
+          <span class="section-label">Para empezar</span>
+          <h2>Cómo agendar</h2>
+          <ol class="steps-list">
+            <li class="step">
+              <span class="step-number" aria-hidden="true">1</span>
+              <div class="step-text">
+                <h3>Cuéntame tu idea</h3>
+                <p>Escríbeme por Instagram. Si no tienes diseño, lo creamos juntos.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-number" aria-hidden="true">2</span>
+              <div class="step-text">
+                <h3>El presupuesto</h3>
+                <p>Para cotizar necesito saber: qué tatuar, tamaño y zona del cuerpo.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-number" aria-hidden="true">3</span>
+              <div class="step-text">
+                <h3>La cita</h3>
+                <p>Al confirmar se cobra un depósito, que se descuenta del precio final. Puedes mover la cita con 24 hrs de anticipación.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <div class="agendar-cta fade-in fade-in--delay">
+          <p>¿Lista para plasmar tu idea en la piel?</p>
+          <a href="https://instagram.com/sophinkarte" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+            Escribir a @sophinkarte
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <a href="#hero" class="footer-logo" aria-label="Sophinkarte — volver arriba">
+        <img src="assets/photos/logo.jpg" alt="Sophinkarte" />
+      </a>
+      <nav class="footer-links" aria-label="Redes y contacto">
+        <a href="https://instagram.com/sophinkarte" target="_blank" rel="noopener noreferrer">@sophinkarte</a>
+        <a href="mailto:smeynialcarrasco@gmail.com">smeynialcarrasco@gmail.com</a>
+      </nav>
+      <p class="footer-copy">Santiago, Chile &nbsp;·&nbsp; © 2025 Sophinkarte</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
